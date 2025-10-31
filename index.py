@@ -12,11 +12,11 @@ with f:
     #      k.write("Using Back Camera")     
 img = st.camera_input("Take a picture")
 if img:
-    h=open("captured_image.png","rb")
-    v=h.read()
+    v=img.getvalue()
     st.download_button(
         label="Download image",
         data=v,
         file_name="captured_image.png",
         mime="image/png"
     )
+
